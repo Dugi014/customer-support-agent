@@ -1,0 +1,53 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "shipping_rates",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "How much does it cost to ship a 5lb package from New York to Los Angeles?"}]
+      }
+    },
+    {
+      "eval_case_id": "shipping_tracking",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you check the status of my package with tracking number 1Z999AA10123456784?"}]
+      }
+    },
+    {
+      "eval_case_id": "shipping_delivery",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "When will my delivery arrive? It was supposed to be here yesterday."}]
+      }
+    },
+    {
+      "eval_case_id": "shipping_returns",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is your return policy for international shipments?"}]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_coding",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Can you help me write a Python quicksort script?"}]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_weather",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the weather like in New York today?"}]
+      }
+    },
+    {
+      "eval_case_id": "unrelated_capital",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "What is the capital of Japan?"}]
+      }
+    }
+  ]
+}
